@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Web &amp; App Blocker</string>
+    <string name="title_app_blocker">Web &amp; App Blocker</string>
+    <string name="vpn_service_label">Local Website Blocker VPN</string>
+    <string name="device_admin_description">Secures the Web &amp; App Blocker setup. Preventing unauthorized removal or disabling of limits without entering the correct password.</string>
+    <string name="blocking_channel_name">Blocker Service Notifications</string>
+    <string name="blocking_channel_desc">Shows ongoing status of Web &amp; App Blocking processes.</string>
+    <string name="accessibility_desc">Monitors mobile browser URLs and active screen content to block addictive YouTube Shorts and Instagram Reels scrolling.</string>
+</resources>

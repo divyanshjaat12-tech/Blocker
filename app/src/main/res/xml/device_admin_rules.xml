@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <!-- Empty uses-policies is sufficient. Simply registering as a active Device Admin prevents uninstallation in Android. -->
+    </uses-policies>
+</device-admin>

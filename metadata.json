@@ -1,0 +1,6 @@
+{
+  "name": "Web & App Blocker",
+  "description": "Securely block websites via dynamic local VPN filter, limit application usage, and secure configurations or deletion with password protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
